@@ -1,112 +1,107 @@
 import { NextResponse } from "next/server";
-import {
-  configuredStableTag,
-  fetchReleaseByTag,
-  findInstallerAsset,
-  normaliseVersion,
-} from "@/lib/desktop-updates";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-type CardKey = "standardFull" | "standardDemo" | "professionalFull" | "professionalDemo";
-type ProductId = "standard" | "professional";
-type Channel = "stable" | "demo";
-type Variant = "full" | "demo";
+const RELEASE_TAG = "V15.2.2";
+const RELEASE_URL =
+  "https://api.github.com/repos/jit0341/lekhaflow-website/releases/tags/" + RELEASE_TAG;
+
+type ProductKey =
+  | "standardFull"
+  | "standardDemo"
+  | "professionalFull"
+  | "professionalDemo";
+
+type Asset = {
+  name?: string;
+  browser_download_url?: string;
+  size?: number;
+  state?: string;
+  digest?: string | null;
+};
+
+type Release = {
+  tag_name?: string;
+  name?: string;
+  html_url?: string;
+  published_at?: string;
+  draft?: boolean;
+  prerelease?: boolean;
+  assets?: Asset[];
+};
+
+const expectedAssets: Record<ProductKey, string> = {
+  standardFull: "LekhaFlow_Standard_Setup_15.2.2.exe",
+  standardDemo: "LekhaFlow_Standard_Demo_Setup_15.2.2.exe",
+  professionalFull: "LekhaFlow_Professional_Setup_15.2.2.exe",
+  professionalDemo: "LekhaFlow_Professional_Demo_Setup_15.2.2.exe",
+};
 
 function emptyAsset() {
-  return { available: false, url: "", name: "", size: 0, version: "", publishedAt: "", tag: "" };
-}
-
-function compareVersions(a: string, b: string): number {
-  const pa = a.split(".").map((part) => Number(part));
-  const pb = b.split(".").map((part) => Number(part));
-  for (let i = 0; i < 3; i += 1) {
-    if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
-  }
-  return 0;
+  return {
+    available: false,
+    url: "",
+    name: "",
+    size: 0,
+    sha256: "",
+    version: "15.2.2",
+  };
 }
 
 export async function GET() {
   try {
-    // Each product/channel can move to a new signed release independently.
-    // This lets Standard Full receive a hotfix without republishing the
-    // already-verified Standard Demo and Professional installers.
-    const mappings: Array<{
-      key: CardKey;
-      product: ProductId;
-      channel: Channel;
-      variant: Variant;
-    }> = [
-      { key: "standardFull", product: "standard", channel: "stable", variant: "full" },
-      { key: "standardDemo", product: "standard", channel: "demo", variant: "demo" },
-      { key: "professionalFull", product: "professional", channel: "stable", variant: "full" },
-      { key: "professionalDemo", product: "professional", channel: "demo", variant: "demo" },
-    ];
+    const response = await fetch(RELEASE_URL, {
+      headers: {
+        Accept: "application/vnd.github+json",
+        "User-Agent": "LekhaFlow-Download-Center",
+      },
+      next: { revalidate: 300 },
+    });
 
-    const tags = Array.from(new Set(
-      mappings.map((item) => configuredStableTag(item.product, item.channel)),
-    ));
-    const releases = new Map<string, Awaited<ReturnType<typeof fetchReleaseByTag>>>();
-    await Promise.all(tags.map(async (tag) => {
-      releases.set(tag, await fetchReleaseByTag(tag));
-    }));
+    if (!response.ok) {
+      throw new Error("GitHub release lookup failed with HTTP " + response.status);
+    }
 
-    const products: Record<CardKey, ReturnType<typeof emptyAsset>> = {
-      standardFull: emptyAsset(),
-      standardDemo: emptyAsset(),
-      professionalFull: emptyAsset(),
-      professionalDemo: emptyAsset(),
-    };
+    const release = (await response.json()) as Release;
+    if (release.tag_name !== RELEASE_TAG || release.draft || release.prerelease) {
+      throw new Error("The approved LekhaFlow " + RELEASE_TAG + " release is not publicly available.");
+    }
 
-    const releaseSummaries: Array<{
-      tag: string;
-      version: string;
-      name: string;
-      url: string;
-      publishedAt: string;
-    }> = [];
+    const assets = Array.isArray(release.assets) ? release.assets : [];
+    const products = {} as Record<ProductKey, ReturnType<typeof emptyAsset>>;
 
-    for (const item of mappings) {
-      const tag = configuredStableTag(item.product, item.channel);
-      const release = releases.get(tag);
-      if (!release) throw new Error("A configured product release could not be loaded.");
-      const version = normaliseVersion(release.tag_name || tag);
-      const asset = findInstallerAsset(release, item.product, version, item.variant);
-      if (asset && asset.browser_download_url && asset.size > 0) {
-        products[item.key] = {
-          available: true,
-          url: asset.browser_download_url,
-          name: asset.name,
-          size: asset.size,
-          version,
-          publishedAt: release.published_at || "",
-          tag: release.tag_name || tag,
-        };
-      }
-      if (!releaseSummaries.some((entry) => entry.tag === tag)) {
-        releaseSummaries.push({
-          tag: release.tag_name || tag,
-          version,
-          name: release.name || "LekhaFlow " + version,
-          url: release.html_url || "",
-          publishedAt: release.published_at || "",
-        });
-      }
+    for (const [key, expectedName] of Object.entries(expectedAssets) as Array<[ProductKey, string]>) {
+      const asset = assets.find((item) =>
+        item.name === expectedName &&
+        (!item.state || item.state === "uploaded") &&
+        /^https:\/\//i.test(String(item.browser_download_url || "")) &&
+        Number(item.size) > 0
+      );
+
+      products[key] = asset
+        ? {
+            available: true,
+            url: asset.browser_download_url || "",
+            name: asset.name || "",
+            size: asset.size || 0,
+            sha256: String(asset.digest || "").replace(/^sha256:/i, ""),
+            version: "15.2.2",
+          }
+        : emptyAsset();
     }
 
     const availableCount = Object.values(products).filter((item) => item.available).length;
-    const latest = [...releaseSummaries].sort((a, b) => compareVersions(b.version, a.version))[0];
+
     return NextResponse.json(
       {
         success: true,
         enabled: true,
-        tag: latest?.tag || "",
-        releaseName: latest?.name || "LekhaFlow Releases",
-        releaseUrl: latest?.url || "",
-        publishedAt: latest?.publishedAt || "",
-        latestVersion: latest?.version || "",
-        releases: releaseSummaries,
+        tag: release.tag_name,
+        releaseName: release.name || "LekhaFlow 15.2.2",
+        releaseUrl: release.html_url || "",
+        publishedAt: release.published_at || "",
+        latestVersion: "15.2.2",
         availableCount,
         products,
       },
@@ -115,7 +110,7 @@ export async function GET() {
           "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
           "X-Content-Type-Options": "nosniff",
         },
-      },
+      }
     );
   } catch (error) {
     console.error("LekhaFlow Download Center API error:", error);
@@ -131,7 +126,10 @@ export async function GET() {
           professionalDemo: emptyAsset(),
         },
       },
-      { status: 502, headers: { "Cache-Control": "no-store, max-age=0" } },
+      {
+        status: 502,
+        headers: { "Cache-Control": "no-store, max-age=0" },
+      }
     );
   }
 }
