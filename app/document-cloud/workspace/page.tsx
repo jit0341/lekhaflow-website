@@ -76,8 +76,8 @@ export default function DocumentCloudWorkspace() {
             return;
           }
           const responseText = (xhr.responseText || "").slice(0, 500);
-          const codeMatch = responseText.match(/<Code>([^<]+)<\\/Code>/i);
-          const messageMatch = responseText.match(/<Message>([^<]+)<\\/Message>/i);
+          const codeMatch = responseText.match(/<Code>([^<]+)<\/Code>/i);
+          const messageMatch = responseText.match(/<Message>([^<]+)<\/Message>/i);
           const providerError = [codeMatch?.[1], messageMatch?.[1]].filter(Boolean).join(": ");
           reject(new Error(
             providerError
