@@ -284,14 +284,14 @@ export default function DownloadsPage() {
                   <p className="max-w-xl text-sm leading-6 text-slate-600">
                     A standalone mobile calculator with year-wise growth, a visual chart and export tools. Tested successfully on Android 16.
                   </p>
-                  <p className="mt-3 text-xs font-semibold text-slate-500">App version 1.1 · APK publication in progress</p>
+                  <p className="mt-3 text-xs font-semibold text-slate-500">App version 1.1 · Signed Android release</p>
                 </div>
               </div>
               <div className="shrink-0">
-                <span className="inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-xl bg-slate-200 px-5 py-3.5 text-xs font-black uppercase tracking-widest text-slate-500" aria-disabled="true">
+                <a href="https://github.com/jit0341/lekhaflow-website/releases/download/calculator-v1.1/app-release.apk" download="LekhaFlow-Compound-Interest-Calculator-v1.1.apk" className="inline-flex items-center justify-center gap-2 rounded-xl bg-teal-600 px-5 py-3.5 text-xs font-black uppercase tracking-widest text-white shadow-sm transition hover:bg-teal-700">
                   <Download size={16} />
-                  Publishing APK
-                </span>
+                  Download APK
+                </a>
               </div>
             </div>
           </div>
