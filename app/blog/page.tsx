@@ -1,4 +1,4 @@
-import { ArrowRight, Calendar, User, Share2 } from "lucide-react";
+import { ArrowRight, Calendar, User, Share2, MessageCircle } from "lucide-react";
 
 interface BlogPost {
   id: string;
