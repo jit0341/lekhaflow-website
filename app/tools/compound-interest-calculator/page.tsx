@@ -184,8 +184,8 @@ export default function CompoundInterestCalculatorPage() {
           <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-5">
             <div className="flex items-center gap-3"><Smartphone className="text-teal-400"/><h2 className="font-bold text-white">Use it on your Android phone</h2></div>
             <p className="mt-3 text-sm leading-6 text-slate-400">Prefer the mobile app? Download the LekhaFlow Android APK and install it on your device. The app works offline after installation.</p>
-            <a href="/downloads/lekhaflow-compound-interest-v1.1.apk" download className="mt-4 inline-flex items-center gap-2 rounded-xl bg-teal-500 px-4 py-3 text-sm font-bold text-slate-950 hover:bg-teal-400"><Download size={17}/> Download Android APK</a>
-            <p className="mt-2 text-xs text-amber-300">APK file will be enabled once the signed release file is uploaded to this website.</p>
+            <div className="mt-4 inline-flex cursor-not-allowed items-center gap-2 rounded-xl bg-slate-700 px-4 py-3 text-sm font-bold text-slate-300" aria-disabled="true"><Download size={17}/> Android APK — Coming soon</div>
+            <p className="mt-2 text-xs text-amber-300">The Android download will be enabled after the signed APK is uploaded.</p>
           </div>
           <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-5">
             <div className="flex items-center gap-3"><ShieldCheck className="text-teal-400"/><h2 className="font-bold text-white">Privacy & calculation</h2></div>
