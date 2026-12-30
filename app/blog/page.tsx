@@ -449,7 +449,7 @@ XML = Extensible Markup Language
 
 Tally Prime को XML format में ही data चाहिए होता है:
 
-\\`\\`\\`xml
+\`\`\`xml
 <?xml version="1.0" encoding="UTF-8"?>
 <TALLY>
   <VOUCHER>
@@ -466,13 +466,13 @@ Tally Prime को XML format में ही data चाहिए होता
     </LINEITEM>
   </VOUCHER>
 </TALLY>
-\\`\\`\\`
+\`\`\`
 
 ---
 
 ## 📊 Bulk Import Process Flowchart
 
-\\`\\`\\`
+\`\`\`
 Excel/CSV Data
     ↓
 LekhaFlow Processing
@@ -484,7 +484,7 @@ Validation Check
 Tally Prime Import
     ↓
 Vouchers Created ✅
-\\`\\`\\`
+\`\`\`
 
 ---
 
