@@ -37,6 +37,7 @@ const mainLinks = [
   { name: "How It Works", href: "/how-it-works" },
   { name: "Pricing", href: "/pricing" },
   { name: "Partners", href: "/partner" },
+  { name: "Utility", href: "/tools" },
   { name: "Downloads", href: "/downloads" },
   { name: "Insights", href: "/blog" },
   { name: "Contact & Support", href: "/contact" },
