@@ -57,20 +57,20 @@ PDF to Tally Import एक **automated accounting process** है जहाँ 
 ## 📊 PDF to Tally की Traditional Method vs Modern Method
 
 ### ❌ Traditional (Manual) Method:
-```
+\`\`\`
 Invoice Receipt → Manual Entry → Verification → Tally में डालो
 समय: 3-5 मिनट प्रति invoice
 Accuracy: 85-90% (Errors संभव)
 Cost: Staff salary + Rework
-```
+\`\`\`
 
 ### ✅ Modern Method (LekhaFlow):
-```
+\`\`\`
 PDF Upload → AI Processing → XML Generate → Auto Import
 समय: 10 सेकंड प्रति invoice
 Accuracy: 99.9% (AI-verified)
 Cost: Minimal software license
-```
+\`\`\`
 
 ---
 
@@ -252,23 +252,23 @@ LekhaFlow का **Free Demo** लो और देखो कि आपकी ac
 - Tally Version: Tally Prime 4.0
 
 ### Before Automation:
-```
+\`\`\`
 Daily invoices: 40 entries
 Time per entry: 3 minutes
 Total daily time: 120 minutes
 Monthly time waste: 2,400 minutes (40 hours)
 Errors per month: 10-15
-```
+\`\`\`
 
 ### After LekhaFlow Implementation:
-```
+\`\`\`
 Daily invoices: 40 entries (automated)
 Time per entry: 10 seconds
 Total daily time: 6.67 minutes
 Monthly time save: 111.33 hours
 Errors per month: 0-1
 Annual salary saved: ₹1,80,000
-```
+\`\`\`
 
 **ROI: 6 months में investment recover हो गया!** 💰
 
@@ -301,28 +301,28 @@ Annual salary saved: ₹1,80,000
 ## 💵 Cost-Benefit Analysis
 
 ### One-Time Costs:
-```
+\`\`\`
 Software License (Annual): ₹25,000
 Training: ₹5,000
 Total: ₹30,000
-```
+\`\`\`
 
 ### Monthly Recurring Benefits:
-```
+\`\`\`
 Staff Time Saved: ₹15,000
 Error Reduction (compliance risk): ₹5,000
 Productivity Improvement: ₹3,000
 Total Monthly Benefit: ₹23,000
-```
+\`\`\`
 
 ### Annual ROI:
-```
+\`\`\`
 Monthly Benefit: ₹23,000
 Annual Benefit: ₹2,76,000
 Annual Cost: ₹30,000
 Net Profit: ₹2,46,000
 ROI Percentage: 820%
-```
+\`\`\`
 
 ---
 
@@ -449,7 +449,7 @@ XML = Extensible Markup Language
 
 Tally Prime को XML format में ही data चाहिए होता है:
 
-\`\`\`xml
+\\`\\`\\`xml
 <?xml version="1.0" encoding="UTF-8"?>
 <TALLY>
   <VOUCHER>
@@ -466,13 +466,13 @@ Tally Prime को XML format में ही data चाहिए होता
     </LINEITEM>
   </VOUCHER>
 </TALLY>
-\`\`\`
+\\`\\`\\`
 
 ---
 
 ## 📊 Bulk Import Process Flowchart
 
-\`\`\`
+\\`\\`\\`
 Excel/CSV Data
     ↓
 LekhaFlow Processing
@@ -484,7 +484,7 @@ Validation Check
 Tally Prime Import
     ↓
 Vouchers Created ✅
-\`\`\`
+\\`\\`\\`
 
 ---
 
@@ -529,17 +529,17 @@ Vouchers Created ✅
 Monthly 500 sales invoices manually entry करते थे
 
 ### Traditional Method:
-```
+\`\`\`
 Manual Entry × 500 invoices = 2500 minutes
 = 41.67 hours
 = 5 working days!
-```
+\`\`\`
 
 ### LekhaFlow Method:
-```
+\`\`\`
 Upload + Process + Import = 15 minutes
 = Same day में 500 vouchers ready!
-```
+\`\`\`
 
 **Time Saving: 41.5 hours per month = 6.5 days!** 🚀
 
@@ -683,7 +683,7 @@ Indian accounting firms में एक बहुत ही बड़ा proble
 ## 🔄 Complete Data Entry Automation Workflow
 
 ### Level 1: Invoice Processing
-```
+\`\`\`
 PDF/Image Invoice
     ↓
 OCR Extraction
@@ -693,10 +693,10 @@ AI Validation
 XML Generation
     ↓
 Tally Import ✅
-```
+\`\`\`
 
 ### Level 2: Bank Reconciliation
-```
+\`\`\`
 Bank Statement
     ↓
 Transaction Extraction
@@ -706,10 +706,10 @@ Ledger Mapping
 Automatic Matching
     ↓
 Reconciliation Done ✅
-```
+\`\`\`
 
 ### Level 3: GST Compliance
-```
+\`\`\`
 Invoices Data
     ↓
 GSTR-2B Matching
@@ -719,14 +719,14 @@ Discrepancy Detection
 Automatic Resolution
     ↓
 Compliance Ready ✅
-```
+\`\`\`
 
 ---
 
 ## 📈 Transformation: Before & After Automation
 
 ### BEFORE (Manual Process):
-```
+\`\`\`
 Daily Timeline:
 9:00 AM - Invoice collection
 9:30 AM - Manual entry start
@@ -741,10 +741,10 @@ Monthly Impact:
 - ₹15,000 staff cost
 - 10-15% error rate
 - 2-3 days month-end delay
-```
+\`\`\`
 
 ### AFTER (Automated Process):
-```
+\`\`\`
 Daily Timeline:
 9:00 AM - Upload invoices
 9:05 AM - Start rest of work
@@ -756,7 +756,7 @@ Monthly Impact:
 - ₹1,000 cost
 - <1% error rate
 - Zero month-end delay
-```
+\`\`\`
 
 ---
 
@@ -811,35 +811,35 @@ Monthly Impact:
 ## 💰 Financial Impact Analysis
 
 ### Investment (Year 1):
-```
+\`\`\`
 Software License: ₹25,000
 Training & Setup: ₹5,000
 Total: ₹30,000
-```
+\`\`\`
 
 ### Direct Savings:
-```
+\`\`\`
 Staff Time: 112 hours/month × ₹150/hour = ₹16,800/month
 Error Reduction: 15% × ₹100 avg = ₹1,500/month
 Penalty Avoidance: 1% reduction = ₹2,000/month
 Total Monthly: ₹20,300
-```
+\`\`\`
 
 ### Indirect Benefits:
-```
+\`\`\`
 Improved Decision Making: Better data = Better insights
 Client Satisfaction: Faster reports, fewer corrections
 Staff Satisfaction: Less tedious work, more skilled tasks
 Business Growth: Capacity to take more clients
-```
+\`\`\`
 
 ### Year 1 ROI:
-```
+\`\`\`
 Annual Direct Savings: ₹20,300 × 12 = ₹2,43,600
 Less Investment: ₹30,000
 Net Profit: ₹2,13,600
 ROI %: 712%
-```
+\`\`\`
 
 ---
 
@@ -867,41 +867,41 @@ ROI %: 712%
 ## ⚡ Advanced Automation Features
 
 ### 1. Smart Invoice Classification
-```
+\`\`\`
 Automatically identifies:
 - Purchase invoices
 - Sales invoices
 - Debit notes
 - Credit notes
 - Advance receipts
-```
+\`\`\`
 
 ### 2. GST Intelligence
-```
+\`\`\`
 Automatically:
 - Calculates GST
 - Verifies tax slab
 - Matches with GSTR-2B
 - Identifies discrepancies
-```
+\`\`\`
 
 ### 3. Vendor Management
-```
+\`\`\`
 Automatically:
 - Recognizes vendors
 - Updates vendor ledger
 - Tracks payment terms
 - Manages reconciliation
-```
+\`\`\`
 
 ### 4. Financial Intelligence
-```
+\`\`\`
 Provides:
 - Real-time cash flow
 - Profitability analysis
 - Aging analysis
 - Trend reports
-```
+\`\`\`
 
 ---
 
@@ -999,27 +999,27 @@ Artificial Intelligence ने सभी industries को change कर दि�
 AI Accounting एक **intelligent system** है जो:
 
 ### Level 1: Recognition
-```
+\`\`\`
 AI automatically पहचानता है:
 - Invoice type (Sales/Purchase/Debit/Credit note)
 - Vendor/Customer identity
 - Invoice date और number
 - Line items और amounts
 - Tax rates और calculations
-```
+\`\`\`
 
 ### Level 2: Learning
-```
+\`\`\`
 AI learns करता है:
 - Your business patterns
 - Typical vendor transactions
 - Regular recurring items
 - Standard tax treatments
 - Your specific business rules
-```
+\`\`\`
 
 ### Level 3: Automation
-```
+\`\`\`
 AI automatically करता है:
 - Invoice categorization
 - GST verification
@@ -1027,24 +1027,24 @@ AI automatically करता है:
 - Tax calculations
 - Tally voucher creation
 - Bank statement matching
-```
+\`\`\`
 
 ### Level 4: Optimization
-```
+\`\`\`
 AI continuously सुधारता है:
 - Accuracy rates
 - Processing speed
 - Error detection
 - Compliance matching
 - Future predictions
-```
+\`\`\`
 
 ---
 
 ## 🧠 How AI Technology Works in Accounting
 
 ### 1. Machine Learning Engine
-```
+\`\`\`
 Input: PDF/Image Invoice
   ↓
 OCR Processing: 99% text extraction
@@ -1058,19 +1058,19 @@ Extraction: All relevant data remove करो
 Validation: Cross-check करो
   ↓
 Output: Structured data
-```
+\`\`\`
 
 ### 2. Deep Learning Model
-```
+\`\`\`
 Training Data: 50,000+ Indian invoices analyzed
 Neural Network: 10+ layers deep
 Accuracy: 99.7% on test data
 Continuous Learning: हर नया invoice से सीखता है
 Adaptation: Market changes को समझ लेता है
-```
+\`\`\`
 
 ### 3. Natural Language Processing (NLP)
-```
+\`\`\`
 Understands:
 - Invoice descriptions (Hindi/English)
 - Vendor names (Multiple formats)
@@ -1078,24 +1078,24 @@ Understands:
 - Special notations
 - Abbreviations
 - Handwritten text
-```
+\`\`\`
 
 ---
 
 ## 💡 Real-World AI Accounting Examples
 
 ### Example 1: Invoice with Handwritten Notes
-```
+\`\`\`
 Traditional System: ❌ Cannot process
 AI System: ✅ Correctly identifies all details
 
 "Invoice for raw materials, quantity increased per verbal request"
 AI extracts: Invoice type, amount, date, vendor, special note
 Action: Flags for verification, auto-categorizes
-```
+\`\`\`
 
 ### Example 2: GST Calculation Verification
-```
+\`\`\`
 Invoice shows:
 - Amount: ₹50,000
 - GST: ₹7,500
@@ -1104,10 +1104,10 @@ Invoice shows:
 Traditional System: ❌ Manual verification by CA
 AI System: ✅ Calculates expected tax (₹9,000)
 Action: Flags discrepancy, suggests correction
-```
+\`\`\`
 
 ### Example 3: Multi-Part Invoice
-```
+\`\`\`
 One vendor sends:
 - 3 invoices for same shipment
 - Different GST rates
@@ -1116,36 +1116,36 @@ One vendor sends:
 Traditional System: ❌ Manual consolidation needed
 AI System: ✅ Automatically consolidates
 Action: Creates single grouped entry or multiple linked entries
-```
+\`\`\`
 
 ---
 
 ## 📊 AI Performance Metrics
 
 ### Accuracy Rates:
-```
+\`\`\`
 Invoice Amount: 99.9% accuracy
 Vendor Name: 99.5% accuracy
 Date Recognition: 99.8% accuracy
 GST Calculation: 99.95% accuracy
 Line Item Details: 99.2% accuracy
 Overall: 99.7% average
-```
+\`\`\`
 
 ### Speed Improvements:
-```
+\`\`\`
 Manual Entry: 3-5 minutes per invoice
 Traditional Software: 2-3 minutes per invoice
 AI-Powered: 10-15 seconds per invoice
 Improvement: 95% faster! ⚡
-```
+\`\`\`
 
 ### Error Reduction:
-```
+\`\`\`
 Before AI: 12-15% error rate
 After AI: 0.3% error rate
 Improvement: 97% fewer errors! ✅
-```
+\`\`\`
 
 ---
 
@@ -1170,45 +1170,45 @@ Improvement: 97% fewer errors! ✅
 ## 🔮 Future of AI in Accounting
 
 ### 2026-2027: Predictive Analytics
-```
+\`\`\`
 AI will predict:
 - Cash flow forecasts
 - Vendor payment patterns
 - Seasonal trends
 - Working capital needs
-```
+\`\`\`
 
 ### 2027-2028: Autonomous Accounting
-```
+\`\`\`
 AI will handle:
 - Entire month-end close
 - Tax planning
 - Compliance filing
 - Audit preparation
-```
+\`\`\`
 
 ### 2028+: Intelligent Advisor
-```
+\`\`\`
 AI will provide:
 - Business insights
 - Optimization recommendations
 - Growth opportunities
 - Risk alerts
-```
+\`\`\`
 
 ---
 
 ## 💰 AI Accounting ROI Breakdown
 
 ### Year 1 Costs:
-```
+\`\`\`
 Software License: ₹25,000
 Training: ₹5,000
 Total: ₹30,000
-```
+\`\`\`
 
 ### Year 1 Benefits:
-```
+\`\`\`
 Staff Time Saved:
 - 120 hours/month × ₹150/hour × 12 months
 - = ₹2,16,000
@@ -1228,7 +1228,7 @@ Total Year 1 Benefit: ₹11,98,000+
 Less Investment: ₹30,000
 Net Profit: ₹11,68,000
 ROI: 3,893%
-```
+\`\`\`
 
 ---
 
@@ -1283,14 +1283,14 @@ ROI: 3,893%
 
 ## 📈 Industry Adoption Statistics
 
-```
+\`\`\`
 2023: 15% accounting firms AI use कर रहे थे
 2024: 35% adoption rate
 2025: 58% adoption rate
 2026: 75% adoption rate (current)
 2027: 90% adoption rate (projected)
 2030: 95%+ adoption rate (expected)
-```
+\`\`\`
 
 **अगर आप अभी नहीं shift करते, तो आप competition से पीछे रह जाओगे।**
 
@@ -1361,7 +1361,7 @@ GST Invoice Import एक **compliant process** है जहाँ:
 ## 📋 GST Invoice में क्या-क्या होता है?
 
 ### Mandatory GST Fields:
-```
+\`\`\`
 1. Invoice Number (unique)
 2. Invoice Date
 3. Supplier GSTIN (unique 15-digit)
@@ -1374,10 +1374,10 @@ GST Invoice Import एक **compliant process** है जहाँ:
 10. Total Invoice Amount
 11. Payment Terms
 12. Supplier Signature/E-sign
-```
+\`\`\`
 
 ### Example GST Invoice:
-```
+\`\`\`
 ┌─────────────────────────────────────┐
 │ INVOICE #: INV-2026-001             │
 │ Date: 07-06-2026                    │
@@ -1394,14 +1394,14 @@ GST Invoice Import एक **compliant process** है जहाँ:
 │ SGST (9%): ₹4,500                   │
 │ Total: ₹59,000                      │
 └─────────────────────────────────────┘
-```
+\`\`\`
 
 ---
 
 ## 🔄 Complete GST Invoice to Tally Flow
 
 ### Manual Method (❌ Error-prone):
-```
+\`\`\`
 Invoice Receipt
   ↓
 Manual Data Entry in Tally
@@ -1416,10 +1416,10 @@ Audit Trail Creation
 [Time: 8+ hours per month]
 [Errors: 10-15%]
 [Compliance: 70%]
-```
+\`\`\`
 
 ### Automated Method (✅ Compliant):
-```
+\`\`\`
 Invoice Receipt
   ↓
 AI OCR + Data Extraction
@@ -1436,7 +1436,7 @@ Full Audit Trail Maintained
 [Time: 15 minutes per month]
 [Errors: <1%]
 [Compliance: 99%+]
-```
+\`\`\`
 
 ---
 
@@ -1450,7 +1450,7 @@ GSTR-2B एक **GST Return** है जो:
 - अगर match नहीं होता तो **ITC claim नहीं कर सकते**
 
 ### Manual GSTR-2B Matching:
-```
+\`\`\`
 ❌ GSTR-2B डाउनलोड करो (Excel sheet)
 ❌ Tally से सभी purchases निकालो (Excel में)
 ❌ Manual comparison करो
@@ -1462,10 +1462,10 @@ GSTR-2B एक **GST Return** है जो:
 Time: 40-60 hours per quarter!
 Accuracy: 80-85%
 Risk: High GST audit notice risk!
-```
+\`\`\`
 
 ### Automated GSTR-2B Matching:
-```
+\`\`\`
 ✅ GSTR-2B automatically download होता है
 ✅ Tally से data directly pull होता है
 ✅ System automatically match करता है
@@ -1477,45 +1477,45 @@ Risk: High GST audit notice risk!
 Time: 5-10 hours per quarter
 Accuracy: 99%+
 Risk: Zero audit notice risk!
-```
+\`\`\`
 
 ---
 
 ## 🚀 Step-by-Step: GST Invoice Import Implementation
 
 ### Phase 1: Setup (Day 1)
-```
+\`\`\`
 1. LekhaFlow install करो
 2. GSTIN configure करो (अपना)
 3. Tax rates add करो (CGST, SGST, IGST सही-सही)
 4. Tally से connect करो
 5. Test run करो 5 invoices के साथ
-```
+\`\`\`
 
 ### Phase 2: Data Import (Day 2-3)
-```
+\`\`\`
 1. सभी pending invoices collect करो
 2. Bulk upload करो LekhaFlow में
 3. System automatically process करेगा
 4. XML auto-generate होगा
 5. Tally में auto-import होगा
-```
+\`\`\`
 
 ### Phase 3: Verification (Day 4)
-```
+\`\`\`
 1. सभी imported entries verify करो
 2. GSTR-2B से match करो
 3. Discrepancies resolve करो
 4. Audit trail check करो
-```
+\`\`\`
 
 ### Phase 4: Monthly Routine (Ongoing)
-```
+\`\`\`
 1. Daily: Invoices upload करो as they come
 2. Weekly: Verification check करो
 3. Monthly: GSTR-2B matching करो
 4. Quarterly: Full compliance audit करो
-```
+\`\`\`
 
 ---
 
@@ -1523,7 +1523,7 @@ Risk: Zero audit notice risk!
 
 Automated system आपको दिखाता है:
 
-```
+\`\`\`
 ┌─ GST DASHBOARD ─────────────────────┐
 │                                     │
 │ Total Invoices Imported: 2,450     │
@@ -1544,7 +1544,7 @@ Automated system आपको दिखाता है:
 │ Status: Ready ✅                    │
 │                                     │
 └─────────────────────────────────────┘
-```
+\`\`\`
 
 ---
 
@@ -1579,46 +1579,46 @@ Automated system आपको दिखाता है:
 ## ⚡ Common GST Invoice Issues & Solutions
 
 ### Issue 1: GSTIN Mismatch
-```
+\`\`\`
 Problem: Supplier का GSTIN change हुआ
 Solution: Update करो Vendor master में, new GSTIN से import करो
 Prevention: Annually supplier GSTIN verify करो
-```
+\`\`\`
 
 ### Issue 2: Tax Rate Discrepancy
-```
+\`\`\`
 Problem: Supplier ने गलत tax rate लगाया है
 Solution: GSTR-2B में discrepancy report करो, refund/debit note लो
 Prevention: System automatically flag करेगा rate changes
-```
+\`\`\`
 
 ### Issue 3: Amount Not Matching
-```
+\`\`\`
 Problem: Invoice में ₹59,000, Tally में ₹58,900
 Solution: Check करो rounding method, supplier से verify करो
 Prevention: Automatic rounding validation system में
-```
+\`\`\`
 
 ### Issue 4: Duplicate Invoices
-```
+\`\`\`
 Problem: Same invoice बार-बार import हुआ
 Solution: System automatically detect करेगा duplicate, skip करेगा
 Prevention: Duplicate check हमेशा ON रहता है
-```
+\`\`\`
 
 ---
 
 ## 📈 GST Compliance ROI
 
 ### Costs:
-```
+\`\`\`
 Software (Annual): ₹25,000
 Training: ₹2,000
 Total: ₹27,000
-```
+\`\`\`
 
 ### Benefits:
-```
+\`\`\`
 Time Saved: 200 hours × ₹100/hr = ₹20,000
 GST Penalty Avoidance: 0.5% risk reduction = ₹1,00,000 potential
 ITC Optimization: 2% additional claims = ₹50,000+
@@ -1627,7 +1627,7 @@ Compliance Confidence: Priceless
 
 Total Annual Benefit: ₹2,20,000+
 ROI: 814%
-```
+\`\`\`
 
 ---
 
