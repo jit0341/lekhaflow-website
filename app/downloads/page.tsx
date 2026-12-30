@@ -257,7 +257,7 @@ export default function DownloadsPage() {
           })}
         </div>
 
-        <section aria-labelledby="utility-software-heading" className="mt-20 border-t border-slate-200 pt-14">
+        <section id="utility-software" aria-labelledby="utility-software-heading" className="mt-20 border-t border-slate-200 pt-14">
           <div className="mb-8 text-center">
             <p className="mb-3 text-xs font-black uppercase tracking-[0.25em] text-teal-700">
               Independent Utility Applications
