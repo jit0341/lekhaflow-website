@@ -46,6 +46,9 @@ export default function LekhaFlowLanding() {
             <Link href="/blog" className="text-amber-500 hover:text-amber-400 transition-colors font-black">
               Insights
             </Link>
+            <Link href="/tools/compound-interest-calculator" className="text-teal-400 hover:text-teal-300 transition-colors font-black">
+              Free Utility
+            </Link>
             <a href="#pricing" className="hover:text-teal-400 transition-colors text-teal-500">Pricing</a>
             <button className="bg-teal-600 hover:bg-teal-700 text-white px-6 py-3 rounded-xl transition-all shadow-lg shadow-teal-900/20">
               Request Demo
@@ -459,6 +462,9 @@ export default function LekhaFlowLanding() {
           <p className="text-slate-600 text-xs font-medium">
             Built for Chartered Accountants, Tax Professionals & Accounting Firms using Tally Prime & BUSY ERP9
           </p>
+          <Link href="/tools/compound-interest-calculator" className="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-5 py-2 text-xs font-black uppercase tracking-widest text-teal-300 hover:bg-teal-500/20">
+            <Calculator size={14} /> Try Free Compound Interest Calculator
+          </Link>
         </div>
       </footer>
 
