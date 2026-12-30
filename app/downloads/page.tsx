@@ -257,6 +257,46 @@ export default function DownloadsPage() {
           })}
         </div>
 
+        <section aria-labelledby="utility-software-heading" className="mt-20 border-t border-slate-200 pt-14">
+          <div className="mb-8 text-center">
+            <p className="mb-3 text-xs font-black uppercase tracking-[0.25em] text-teal-700">
+              Independent Utility Applications
+            </p>
+            <h2 id="utility-software-heading" className="text-3xl font-black tracking-tight text-slate-950 md:text-4xl">
+              Utility Software
+            </h2>
+            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-slate-600">
+              Standalone productivity tools from LekhaFlow. These utilities are separate downloads and are not LekhaFlow desktop editions.
+            </p>
+          </div>
+
+          <div className="mx-auto max-w-3xl rounded-3xl border border-teal-200 bg-gradient-to-br from-white to-teal-50/60 p-6 shadow-sm sm:p-8">
+            <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-start gap-4">
+                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-teal-100 text-2xl" aria-hidden="true">
+                  📱
+                </div>
+                <div>
+                  <div className="mb-2 flex flex-wrap items-center gap-2">
+                    <h3 className="text-xl font-black text-slate-950">LekhaFlow Compound Interest Calculator</h3>
+                    <span className="rounded-full bg-teal-100 px-2.5 py-1 text-[10px] font-black uppercase tracking-wide text-teal-800">Android Utility</span>
+                  </div>
+                  <p className="max-w-xl text-sm leading-6 text-slate-600">
+                    A standalone mobile calculator with year-wise growth, a visual chart and export tools. Tested successfully on Android 16.
+                  </p>
+                  <p className="mt-3 text-xs font-semibold text-slate-500">App version 1.1 · APK publication in progress</p>
+                </div>
+              </div>
+              <div className="shrink-0">
+                <span className="inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-xl bg-slate-200 px-5 py-3.5 text-xs font-black uppercase tracking-widest text-slate-500" aria-disabled="true">
+                  <Download size={16} />
+                  Publishing APK
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <div className="mt-9 text-center text-sm text-slate-600">
           {loading
             ? "Checking the official release…"
